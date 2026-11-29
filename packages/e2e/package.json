@@ -1,6 +1,6 @@
 {
   "name": "@ez-gform/e2e",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Live network end-to-end tests for ez-gform. Not part of `pnpm test`.",
   "homepage": "https://ez-gform.vercel.app/",

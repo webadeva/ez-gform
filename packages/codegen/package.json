@@ -1,6 +1,6 @@
 {
   "name": "@ez-gform/codegen",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Pure code generators (JSON schema, TS types, React component, HTML form) from a parsed Google Form schema.",
   "homepage": "https://ez-gform.vercel.app/",
   "author": {
