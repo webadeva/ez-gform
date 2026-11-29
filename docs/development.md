@@ -6,7 +6,7 @@
 pnpm install
 ```
 
-Requires Node 24 (see `.nvmrc`) and pnpm (pinned via `packageManager` in
+Requires Node 26 (see `.nvmrc`) and pnpm (pinned via `packageManager` in
 `package.json`).
 
 ## Scripts
